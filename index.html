@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWD - Alo Web Design</title>
+
+    <!-- Meta SEO y Descripción -->
+    <meta name="description"
+        content="AWD - Alo Web Design. Agencia de creación de páginas web profesionales por Alonso C.">
+
+    <!-- Fuentes Google: Outfit y Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Hoja de Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Fondos dinámicos / Glow -->
+    <div class="glow-bg top-glow"></div>
+    <div class="glow-bg bottom-glow"></div>
+
+    <!-- Watermark Logo AWD -->
+    <div class="watermark-bg"></div>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span>AWD</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero">Inicio</a>
+                <a href="#about">Identidad</a>
+                <a href="#technologies">Tecnologías</a>
+                <a href="#portfolio">Portafolio</a>
+                <a href="#contact" class="btn btn-outline">Contacto</a>
+            </nav>
+            <div class="menu-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content fade-in">
+                <div class="badge">Agencia de Desarrollo Web</div>
+                <h1>Eleva tu presencia digital con <span class="text-gradient">AWD</span></h1>
+                <p>Soy Alonso, fundador de Alo Web Design y estudiante de Ingeniería en TIC. Creamos experiencias web
+                    premium, rápidas e impactantes para llevar tu negocio al siguiente nivel.</p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">Ver Proyectos <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="#about" class="btn btn-secondary">Conócenos</a>
+                </div>
+            </div>
+
+            <div class="hero-image fade-in delay-1">
+                <div class="glass-card profile-card">
+                    <div class="profile-img-container">
+                        <!-- LA FOTO DEL USUARIO SE COLOCA AQUI -->
+                        <img src="profile.jpg" alt="Alonso - Fundador AWD" id="profile-img"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Alonso&background=250B4B&color=00f3ff&size=200'">
+                    </div>
+                    <h3>Alonso C.</h3>
+                    <p class="role">Ingeniero Web & Fundador</p>
+                    <div class="social-links">
+                        <a href="#"><i class='bx bxl-github'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <!-- Círculos decorativos orbitando -->
+                <div class="circle-decoration color-cyan"></div>
+                <div class="circle-decoration color-gold"></div>
+            </div>
+        </section>
+
+        <!-- About / Nosotros (Identidad Corporativa) -->
+        <section id="about" class="about-section scroll-anim">
+            <div class="section-header">
+                <h2>Nuestra <span class="text-gradient">Identidad Corporativa</span></h2>
+                <p>Los cimientos sobre los cuales construimos cada línea de código.</p>
+            </div>
+            <div class="mvv-grid">
+                <div class="mvv-card glass-card">
+                    <i class='bx bx-rocket'></i>
+                    <h3>Misión</h3>
+                    <p>Crear soluciones digitales innovadoras, robustas y visualmente atractivas que impulsen el
+                        crecimiento y la presencia online de nuestros clientes, garantizando siempre la mejor
+                        experiencia de usuario.</p>
+                </div>
+                <div class="mvv-card glass-card">
+                    <i class='bx bx-low-vision'></i>
+                    <h3>Visión</h3>
+                    <p>Ser la agencia líder en desarrollo web, reconocida por
+                        nuestra excelencia técnica y el impacto positivo que generamos en las empresas que confían en
+                        nosotros.</p>
+                </div>
+                <div class="mvv-card glass-card">
+                    <i class='bx bx-diamond'></i>
+                    <h3>Nuestros Valores</h3>
+                    <ul class="values-list">
+                        <li><i class='bx bx-check'></i> Innovación Constante</li>
+                        <li><i class='bx bx-check'></i> Excelencia Técnica</li>
+                        <li><i class='bx bx-check'></i> Transparencia e Integridad</li>
+                        <li><i class='bx bx-check'></i> Enfoque al Cliente</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section id="technologies" class="tech-section scroll-anim">
+            <div class="section-header">
+                <h2>Stack <span class="text-gradient">Tecnológico</span></h2>
+                <p>Herramientas de vanguardia que dan vida a nuestros desarrollos corporativos.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item glass-card"><i class='bx bxl-html5'></i><span>HTML5</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-css3'></i><span>CSS3 / UI</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-javascript'></i><span>JavaScript</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-react'></i><span>React.js</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-nodejs'></i><span>Node.js</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-firebase'></i><span>Firebase</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-git'></i><span>Control Git</span></div>
+                <div class="tech-item glass-card"><i class='bx bxl-figma'></i><span>Figma</span></div>
+            </div>
+        </section>
+
+        <!-- Benefits & Compliance Section -->
+        <section id="benefits" class="benefits-section scroll-anim">
+            <div class="benefits-container">
+
+                <div class="benefits-column glass-card">
+                    <div class="column-icon"><i class='bx bx-trending-up'></i></div>
+                    <h3>Beneficios para tu Organización</h3>
+                    <p>Al asociarte con AWD obtendrás una ventaja competitiva real:</p>
+                    <ul class="benefits-list">
+                        <li><i class='bx bxs-badge-check'></i> Reducción de costos operativos y optimización de flujos.
+                        </li>
+                        <li><i class='bx bxs-badge-check'></i> Plataformas totalmente escalables diseñadas para alto
+                            tráfico.</li>
+                        <li><i class='bx bxs-badge-check'></i> Visibilidad web.</li>
+                    </ul>
+                </div>
+
+                <div class="benefits-column glass-card normativo border-cyan">
+                    <div class="column-icon"><i class='bx bx-shield-quarter'></i></div>
+                    <h3>Cumplimiento Normativo</h3>
+                    <p>Aseguramos la integridad corporativa de cada desarrollo:</p>
+                    <ul class="benefits-list">
+                        <li><i class='bx bx-lock-alt'></i> <strong>Privacidad de Datos:</strong> Prácticas orientadas a
+                            normativas aplicables y Leyes de Datos.</li>
+                        <li><i class='bx bx-universal-access'></i> <strong>Accesibilidad Web:</strong> Seguimiento
+                            estricto de estándares W3C / WCAG.</li>
+                        <li><i class='bx bx-check-shield'></i> <strong>Seguridad Técnica:</strong> Cifrado de tránsito
+                            HTTPS e infraestructuras estables.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section scroll-anim">
+            <div class="section-header">
+                <h2>Nuestro <span class="text-gradient">Portafolio</span></h2>
+                <p>Explora nuestras últimas creaciones y soluciones web.</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <a href="https://aloncm.github.io/Hamburguesaslocas.com/" target="_blank"
+                    class="portfolio-card glass-card" style="--bg-img: url('assets/p-hamburguesas.jpg');">
+                    <div class="card-icon"><i class='bx bx-dish'></i></div>
+                    <h3>Hamburguesas Locas</h3>
+                    <p>Estilo industrial y crudo, enfocado en venta gastronómica premium.</p>
+                    <div class="tags"><span>Restaurante</span> <span>UI</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/laspinchescrepas/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-crepas.jpg');">
+                    <div class="card-icon"><i class='bx bx-restaurant'></i></div>
+                    <h3>Las Pinches Crepas</h3>
+                    <p>Sistema comercial con inventario interactivo e interfaz atractiva.</p>
+                    <div class="tags"><span>Aplicación Web</span> <span>Comercio</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/paginawebcontroldeaccesos/" target="_blank"
+                    class="portfolio-card glass-card" style="--bg-img: url('assets/p-accesos.jpg');">
+                    <div class="card-icon"><i class='bx bx-lock-alt'></i></div>
+                    <h3>Control de Accesos</h3>
+                    <p>Plataforma para la gestión y seguridad del acceso corporativo o escolar.</p>
+                    <div class="tags"><span>Seguridad</span> <span>UI</span></div>
+                </a>
+
+                <a href="http://aloncm.github.io/An-lisis-de-Performance-Optimizaci-n/" target="_blank"
+                    class="portfolio-card glass-card" style="--bg-img: url('assets/p-optimizacion.jpg');">
+                    <div class="card-icon"><i class='bx bx-line-chart'></i></div>
+                    <h3>Performance & Optimización</h3>
+                    <p>Análisis técnico para mejorar la velocidad y respuesta web.</p>
+                    <div class="tags"><span>SEO</span> <span>Rendimiento</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/javaa/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-java.jpg');">
+                    <div class="card-icon"><i class='bx bxl-java'></i></div>
+                    <h3>Proyecto Java</h3>
+                    <p>Soluciones y algoritmos implementados usando el poder de Java.</p>
+                    <div class="tags"><span>Java</span> <span>Lógica</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/foda2/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-foda.jpg');">
+                    <div class="card-icon"><i class='bx bx-bullseye'></i></div>
+                    <h3>Análisis FODA</h3>
+                    <p>Aplicación interactiva para esquematizar fortalezas y oportunidades organizacionales.</p>
+                    <div class="tags"><span>Herramienta</span> <span>Empresa</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/2.5IA/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-ia.jpg');">
+                    <div class="card-icon"><i class='bx bx-brain'></i></div>
+                    <h3>Desarrollo en IA</h3>
+                    <p>Investigación y uso de inteligencias artificiales para soluciones de software.</p>
+                    <div class="tags"><span>IA</span> <span>Innovación</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/PRESENTA2.5/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-presentacion.jpg');">
+                    <div class="card-icon"><i class='bx bx-slideshow'></i></div>
+                    <h3>Presentación IA</h3>
+                    <p>Portal web para la exposición y presentación de temas avanzados sobre IA.</p>
+                    <div class="tags"><span>Portal</span> <span>Diseño Web</span></div>
+                </a>
+
+                <a href="https://aloncm.github.io/juego2.6/" target="_blank" class="portfolio-card glass-card"
+                    style="--bg-img: url('assets/p-juego.jpg');">
+                    <div class="card-icon"><i class='bx bx-joystick'></i></div>
+                    <h3>Juego Web</h3>
+                    <p>Entretenimiento interactivo desarrollado con tecnologías web dinámicas.</p>
+                    <div class="tags"><span>Juego</span> <span>Interacción</span></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Call to action / Contact -->
+        <section id="contact" class="contact-section scroll-anim">
+            <div class="contact-card glass-card">
+                <h2>¿Listo para empezar tu <span class="text-gradient">Proyecto?</span></h2>
+                <p>Convirtamos tu visión en una realidad digital deslumbrante.</p>
+                <div class="contact-buttons">
+                    <a href="https://www.instagram.com/a.w.d_web_service/" target="_blank" class="btn btn-primary"><i class='bx bxl-instagram'></i>
+                        Contáctanos Ahora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <p>AWD - Alo Web Design &copy; 2026.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Inicio</a>
+                <a href="#portfolio">Proyectos</a>
+                <a href="#contact">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de javascript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
